@@ -1,0 +1,45 @@
+<div class="bc-banner" style="background-color: {{ section.settings.background_color }}; color: {{ section.settings.text_color }};">
+  <div class="bc-banner__content">
+    <h2 class="bc-banner__heading">{{ section.settings.heading }}</h2>
+    <p class="bc-banner__subheading">{{ section.settings.subheading }}</p>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "BC Demo Banner",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Welcome to Our Store"
+    },
+    {
+      "type": "text",
+      "id": "subheading",
+      "label": "Subheading",
+      "default": "Discover amazing products"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background Color",
+      "default": "#f5f5f5"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text Color",
+      "default": "#333333"
+    }
+  ],
+  "presets": [
+    {
+      "name": "BC Demo Banner"
+    }
+  ]
+}
+{% endschema %}
